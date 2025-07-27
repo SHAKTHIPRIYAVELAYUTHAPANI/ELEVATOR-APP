@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "elevator-fault-monitor",
+          "appId": "1:484272831285:android:fac92c7eb0b2a275a16a7c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "elevator-fault-monitor",
+          "configurations": {
+            "android": "1:484272831285:android:fac92c7eb0b2a275a16a7c",
+            "ios": "1:484272831285:ios:4a3826b454e10867a16a7c",
+            "macos": "1:484272831285:ios:4a3826b454e10867a16a7c",
+            "web": "1:484272831285:web:41ff10582f665327a16a7c",
+            "windows": "1:484272831285:web:ce522a8c919b2387a16a7c"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

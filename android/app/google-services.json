@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "484272831285",
+    "firebase_url": "https://elevator-fault-monitor-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "elevator-fault-monitor",
+    "storage_bucket": "elevator-fault-monitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484272831285:android:fac92c7eb0b2a275a16a7c",
+        "android_client_info": {
+          "package_name": "com.example.elevator_monitor_app.elevator_monitor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_mzSTT_DZr7unASvEIRz5OlB4RUkVrQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
